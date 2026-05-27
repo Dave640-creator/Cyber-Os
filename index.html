@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cyberpunk System Dashboard</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+<body>
+
+<div id="particles-js"></div>
+<div class="scanlines"></div>
+
+<header class="topbar glass">
+  <div class="logo">
+    <i class="fa-solid fa-microchip"></i>
+    CYBERCORE OS
+  </div>
+
+  <div class="top-stats">
+    <span id="time"></span>
+    <span>STATUS: ONLINE</span>
+  </div>
+</header>
+
+<main class="dashboard">
+
+  <section class="left-panel">
+
+    <div class="widget glass">
+      <h2>AI ASSISTANT</h2>
+
+      <div class="ai-avatar"></div>
+
+      <div class="voice-wave">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <p id="ai-message">System Stable...</p>
+    </div>
+
+    <div class="widget glass">
+      <h2>SYSTEM STATUS</h2>
+
+      <div class="meter">
+        <label>CPU</label>
+        <div class="bar">
+          <div class="fill cpu"></div>
+        </div>
+      </div>
+
+      <div class="meter">
+        <label>GPU</label>
+        <div class="bar">
+          <div class="fill gpu"></div>
+        </div>
+      </div>
+
+      <div class="meter">
+        <label>RAM</label>
+        <div class="bar">
+          <div class="fill ram"></div>
+        </div>
+      </div>
+
+      <div class="meter">
+        <label>VRAM</label>
+        <div class="bar">
+          <div class="fill vram"></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="center-panel">
+
+    <div class="energy-core">
+      <div class="core-ring"></div>
+      <div class="core-ring ring2"></div>
+      <div class="core"></div>
+    </div>
+
+    <div class="widget glass chart-widget">
+      <h2>NETWORK TRAFFIC</h2>
+      <canvas id="trafficChart"></canvas>
+    </div>
+
+    <div class="widget glass terminal">
+      <h2>TERMINAL</h2>
+      <div class="terminal-content" id="terminal"></div>
+    </div>
+
+  </section>
+
+  <section class="right-panel">
+
+    <div class="widget glass radar-widget">
+      <h2>TACTICAL RADAR</h2>
+
+      <div class="radar">
+        <div class="sweep"></div>
+        <div class="dot d1"></div>
+        <div class="dot d2"></div>
+        <div class="dot d3"></div>
+      </div>
+    </div>
+
+    <div class="widget glass music-player">
+      <h2>MUSIC PLAYER</h2>
+
+      <div class="album"></div>
+
+      <div class="controls">
+        <button><i class="fa fa-backward"></i></button>
+        <button><i class="fa fa-play"></i></button>
+        <button><i class="fa fa-forward"></i></button>
+      </div>
+
+      <div class="equalizer">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<div id="notifications"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
